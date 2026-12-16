@@ -1,0 +1,32 @@
+{
+  "model": "wm_viddiff_s779",
+  "group": "WM",
+  "stage": "S-train",
+  "metric": "rollout_skill_vs_copy",
+  "value": 0.44145982555096497,
+  "baseline": 0.0,
+  "criteria": {
+    "loss_drop": 0.8,
+    "metric_min": 0.0
+  },
+  "status": "ok",
+  "reason": "",
+  "start": "2026-12-16 15:56:43",
+  "extra": {
+    "item": "Video_Prediction_Diffusion",
+    "params": 2709697,
+    "data": "Moving-FL36 64x64, 10 frames",
+    "steps": 94854,
+    "train_min": 100.1,
+    "eval_mse_model": 40.44933,
+    "eval_mse_copy_last": 72.41973,
+    "eval_skill": 0.44146,
+    "peak_vram_gb": 1.09,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "first10_loss": 0.01145545968134889,
+  "last10_loss": 0.0037413562026952967,
+  "steps": 94854,
+  "gpu_h": 1.668,
+  "end": "2026-12-16 17:36:49"
+}

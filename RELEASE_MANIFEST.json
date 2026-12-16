@@ -1,0 +1,11 @@
+{
+  "tag": "v1.0",
+  "assets": [
+    {
+      "file": "wm_viddiff_model.pth",
+      "run": "wm_viddiff",
+      "sha256": "167933e9d0797a2105623b39afde7c971db218559c788ca5d75859a53137ff7e",
+      "bytes": 10847406
+    }
+  ]
+}

@@ -8,7 +8,7 @@ Part of the Physical AI Spider Grid (PAI-SG) Phase 2 series of the Statera Worki
 
 | item | function (Taxonomy v0.8) | learning paradigm | evidence_level | S verdict (seed 777) | value |
 |---|---|---|---|---|---|
-| Video_Prediction_Diffusion | M04 prediction.world_dynamics | self_supervised (denoising) | from_scratch | pass | 0.431 mean over 3 seeds (range 0.413 - 0.441) |
+| Video_Prediction_Diffusion | M04 prediction.world_dynamics | self_supervised (denoising) | from_scratch | pass | 0.439 mean over 4 seeds (range 0.413 - 0.463) |
 
 ## Method
 
@@ -23,6 +23,7 @@ Paper: Ho et al., DDPM (arXiv:2006.11239); Song et al., DDIM (arXiv:2010.02502);
 | wm_viddiff | 777 | pass | rollout_skill_vs_copy | 0.413 | 0.012 -> 0.004 | 1.67 | eval_skill=0.413, eval_mse_model=42.506, eval_mse_copy_last=72.420, steps=95276, peak_vram_gb=1.100, params=2709697 |
 | wm_viddiff_s778 | 778 | pass | rollout_skill_vs_copy | 0.438 | 0.011 -> 0.004 | 1.67 | eval_skill=0.438, eval_mse_model=40.728, eval_mse_copy_last=72.420, steps=97688, peak_vram_gb=1.100, params=2709697 |
 | wm_viddiff_s779 | 779 | pass | rollout_skill_vs_copy | 0.441 | 0.011 -> 0.004 | 1.67 | eval_skill=0.441, eval_mse_model=40.449, eval_mse_copy_last=72.420, steps=94854, peak_vram_gb=1.090, params=2709697 |
+| wm_viddiff_s780 | 780 | pass | rollout_skill_vs_copy | 0.463 | 0.011 -> 0.004 | 1.67 | eval_skill=0.463, eval_mse_model=38.863, eval_mse_copy_last=72.420, steps=94424, peak_vram_gb=1.090, params=2709697 |
 
 S verdict rule: completed; training loss of the last 10 % of the steps <= 0.8 x the first 10 % (1.05 for a fine-tune that starts from a converged model, 0.95-1.0 for adaptation); value >= the job's minimum (stored in `results/<run>/result.json`). `loss.jsonl` holds every step.
 
